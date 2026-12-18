@@ -1,0 +1,25 @@
+# Downloaded datasets, annotations, checkpoints, and generated image files
+/inputs/
+/data/
+*.pyth
+*.pth
+*.pt
+*.zip
+*.part
+
+# Local scientific/Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary runner log; the verified results/ logs are tracked
+/evaluation-console.log

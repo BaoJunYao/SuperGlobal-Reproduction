@@ -1,0 +1,4 @@
+setting,measured_easy,measured_medium,measured_hard,paper_medium,paper_hard
+rerank_off,94.78,83.83,67.65,83.9,67.7
+rerank_top400,96.99,88.21,75.58,88.8,77.1
+gain_pp,2.21,4.38,7.93,4.9,9.4
