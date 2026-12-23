@@ -117,7 +117,7 @@ ResNet-50 从图像像素中提取能够表达纹理、形状和结构等视觉�
 GeM（Generalized Mean Pooling）用于将特征响应聚合到一个整体表示中。
 
 $$
-\operatorname{GeM}(x)=\left(\frac{1}{n}\sum_{i=1}^{n}x_i^p\right)^{1/p}
+\mathrm{GeM}(x)=\left(\frac{1}{n}\sum_{i=1}^{n}x_i^p\right)^{1/p}
 $$
 
 以非负特征响应 $x=[1,1,5]$ 为例，平均池化得到约 2.33，取 $p=2$ 的 GeM 得到 3。较大的响应在聚合结果中占有更大权重。当 $p=1$ 时等价于平均池化。
@@ -137,7 +137,7 @@ $$
 提取特征后，程序对向量进行 L2 归一化。对于查询向量 $q$ 和图库向量 $x$，余弦相似度为：
 
 $$
-\operatorname{sim}(q,x)=\frac{q^\top x}{\lVert q\rVert_2\lVert x\rVert_2}
+\mathrm{sim}(q,x)=\frac{q^\top x}{\lVert q\rVert_2\lVert x\rVert_2}
 $$
 
 向量归一化后，余弦相似度可以由点积得到。程序通过矩阵乘法
